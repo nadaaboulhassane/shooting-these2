@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réservation Shooting Thèse</title>
+<link rel="stylesheet" href="Untitled-2.css">
+</head>
+<body class="theme-uni">
+<header class="header">
+<h1>Ma Thèse</h1>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="Untitled-4.html">Réserver</a>
+<a href="about.html">À propos</a>
+ </nav>
+</header>
+
+
+<main class="container">
+<section class="hero">
+<h2>Organisez votre shooting de fin d'études</h2>
+<p>Choisissez un créneau disponible, recevez une confirmation automatique et discutez avec nous .</p>
+</section>
+
+
+<section class="form-section">
+<h3>Réserver un créneau</h3>
+<form id="bookingForm">
+<label>Nom complet<input type="text" id="name" required></label>
+<label>Email<input type="email" id="email" required></label>
+<label>Téléphone (WhatsApp)<input type="tel" id="phone" placeholder="ex: +212 6XXXXXXXX" required></label>
+<label>Nos pack
+<select id="type">
+<option value="Standard">Standard</option>
+<option value="Silver">Silver</option>
+<option value="Royal">Royal</option>
+</select>
+</label>
+<label>Lieu de thèse
+<select id="thesisPlace">
+<option value="salle de thèse">Salle de thèse</option>
+<option value="salle de conférence">Salle de conférence</option>
+<option value="autre">Autre</option>
+</select>
+</label>
+<label id="thesisPlaceOtherWrap" class="hidden" style="display:none;">Préciser le lieu (thèse)
+<input type="text" id="thesisPlaceOther" placeholder="Précisez le lieu">
+</label>
+<label>Lieu buffet
+<select id="buffetPlace">
+<option value="buvette">Buvette</option>
+<option value="hôtel">Hôtel</option>
+<option value="autre">Autre</option>
+</select>
+</label>
+<label id="buffetPlaceOtherWrap" class="hidden" style="display:none;">Préciser le lieu (buffet)
+<input type="text" id="buffetPlaceOther" placeholder="Précisez le lieu">
+</label>
+<label>Date<input type="date" id="date" required></label>
+<div id="dateError" class="message hidden"></div>
+<label>Heure<input type="time" id="time" required></label>
+<button type="submit">Réserver</button>
+</form>
+
+
+<div id="robotMessage" class="message robot hidden"></div>
+<div id="successAuto" class="message hidden">✅ Merci pour votre réservation et de nous avoir fait confiance !<br>Votre demande a été prise en charge. Nous vous répondrons bientôt.</div>
+<div id="personalMessage" class="message personal hidden">
+<h4>Envoyer un message personnalisé à Ma Thèse</h4>
+<textarea id="personalText" placeholder="Écrire un message..."></textarea>
+<button id="sendPersonal">Envoyer le message </button>
+</div>
+
+
+ 
+</section>
+</main>
+
+
+<footer class="footer">
+ <h4>Ma Thèse</h4>
+ <p>
+  <a href="https://www.instagram.com/mathese.kech?igsh=MXdzazc1Y21nMXNmNw==" target="_blank" rel="noopener" aria-label="Instagram">
+   <span style="display:inline-block;width:18px;height:18px;vertical-align:-3px;background:currentColor;mask:url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"%23ffffff\"><path d=\"M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm0 2h10c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3zm12 1a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z\"/></svg>') no-repeat center / contain;"></span>
+   Instagram
+  </a>
+  - - Num: <a href="https://wa.me/212661044288" target="_blank" rel="noopener">+212 661044288</a>
+ </p>
+ <p>• © 2025 Ma Thèse •</p>
+</footer>
+
+
+<script src="Untitled-3.js"></script>
+</body>
+</html>
